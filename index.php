@@ -1,27 +1,17 @@
-<?php
+<!DOCTYPE html>
+<html lang="en">
 
-/*----------------------------------------------------------------------------------------
- * Copyright (c) Microsoft Corporation. All rights reserved.
- * Licensed under the MIT License. See LICENSE in the project root for license information.
- *---------------------------------------------------------------------------------------*/
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Document</title>
+</head>
 
-function sayHello($name) {
-	echo "Hello $name!";
-}
+<body>
+	<h1>Hello I am the php code running in a cloud container </h1>
+	<h2>May be this thing can be a bit difficult for you guys,but just focus upon php not how it is working without having anything on my computer </h2>
+	<p>Now we can edit our code from the local vs code environment as well </p>
+	<h1>yes</h1>
+</body>
 
-?>
-
-<html>
-	<head>
-		<title>Visual Studio Code Remote :: PHP</title>
-	</head>
-	<body>
-		<?php 
-		
-		sayHello('remote world');
-			
-		phpinfo(); 
-			
-		?>
-	</body>
 </html>
